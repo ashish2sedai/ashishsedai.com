@@ -1,0 +1,10 @@
+{% assign u = page.url | absolute_url | url_encode %}{% assign ti = page.title | url_encode | replace: "+", "%20" %}
+<div class="share" aria-label="Share">
+  <span>{{ include.t.share | default: "Share" }}</span>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ u }}" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://twitter.com/intent/tweet?url={{ u }}&text={{ ti }}" target="_blank" rel="noopener">X</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ u }}" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://wa.me/?text={{ ti }}%20{{ u }}" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="mailto:?subject={{ ti }}&body={{ u }}">Email</a>
+  <button type="button" class="copy" data-url="{{ page.url | absolute_url }}">{{ include.t.copy | default: "Copy link" }}</button>
+</div>

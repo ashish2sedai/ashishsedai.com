@@ -9,5 +9,6 @@
 {{ content }}
 </main>
 {% include footer.html %}
+<script>{document.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;navigator.clipboard&&navigator.clipboard.writeText(b.dataset.url).then(()=>{const o=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=o,1500)}).catch(()=>{})})}</script>
 </body>
 </html>
