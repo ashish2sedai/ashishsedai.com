@@ -10,5 +10,6 @@
 </main>
 {% include footer.html %}
 <script>{document.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;navigator.clipboard&&navigator.clipboard.writeText(b.dataset.url).then(()=>{const o=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=o,1500)}).catch(()=>{})})}</script>
+{% if site.goatcounter != "" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>
