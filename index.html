@@ -12,6 +12,6 @@ layout: default
 <section class="wrap latest">
   <h2>Latest writing</h2>
   <div class="cards">
-  {% for post in site.posts limit:6 %}{% include post-card.html post=post %}{% endfor %}
+  {% assign main_posts = site.posts | where_exp: "p", "p.translation != true" %}{% for post in main_posts limit:6 %}{% include post-card.html post=post %}{% endfor %}
   </div>
 </section>

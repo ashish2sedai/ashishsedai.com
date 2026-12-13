@@ -3,6 +3,9 @@ layout: post
 title: "Could AI Tokens Become the Money of the Intelligence Age?"
 description: "In the intelligence age, what matters most may increasingly be not simply how much money you own, but how much intelligence you can command."
 tags: [AI, economics, energy]
+lang: en
+lang_order: 1
+ref: ai-tokens
 ---
 Human societies have repeatedly changed the way they represent and exchange values. Commerce has involved direct exchange, precious metals and coins, paper currency, bank deposits, credit cards, and now largely invisible digital payments. Money itself has endured because it performs three essential functions: it provides a medium of exchange, a store of value, and a common unit for measuring prices. Artificial intelligence raises an intriguing question about what could come next. If AI eventually becomes as fundamental to everyday life as electricity or the internet, embedded in our homes, businesses, vehicles, factories and robots, could access to AI intelligence itself become a form of economic wealth? And could some future version of the AI token evolve from a technical computing unit into something resembling money?
 

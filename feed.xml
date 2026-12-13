@@ -6,7 +6,7 @@ layout: null
 <title>{{ site.title | xml_escape }}</title>
 <link>{{ site.url }}{{ site.baseurl }}/</link>
 <description>{{ site.description | xml_escape }}</description>
-{% for post in site.posts limit:20 %}<item>
+{% assign main_posts = site.posts | where_exp: "p", "p.translation != true" %}{% for post in main_posts limit:20 %}<item>
 <title>{{ post.title | xml_escape }}</title>
 <link>{{ post.url | absolute_url }}</link>
 <guid>{{ post.url | absolute_url }}</guid>

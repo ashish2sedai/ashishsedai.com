@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% assign words = content | strip_html | number_of_words %}{% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
+<section class="pagehead post"><div class="wrap">
+  <p class="meta">{{ page.date | date: "%B %-d, %Y" }} · {% if page.lang == nil or page.lang == "en" %}{{ words | divided_by: 220 | plus: 1 }} min read{% if page.tags.size > 0 %} · {{ page.tags | join: ", " }}{% endif %}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.description %}<p class="lede hl">{{ page.description }}</p>{% endif %}
+  {% if page.ref %}{% assign versions = site.posts | where: "ref", page.ref | sort: "lang_order" %}{% if versions.size > 1 %}
+  <p class="langs" aria-label="Languages">{% for v in versions %}{% assign vl = v.lang | default: "en" %}{% if v.url == page.url %}<span>{{ site.data.i18n[vl].name }}</span>{% else %}<a href="{{ v.url | relative_url }}" lang="{{ vl }}">{{ site.data.i18n[vl].name }}</a>{% endif %}{% endfor %}</p>
+  {% endif %}{% endif %}
+</div></section>
+<article class="wrap prose">
+{{ content }}
+<hr>
+<p class="sign">{{ t.written }} {{ site.author }}. <a href="{{ '/posts/' | relative_url }}">{{ t.more }}</a> · <a href="{{ '/contact/' | relative_url }}">{{ t.hello }}</a></p>
+</article>
