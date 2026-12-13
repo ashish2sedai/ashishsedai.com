@@ -3,6 +3,7 @@ layout: post
 title: "क्या एआई टोकन इंटेलिजेंस युग का पैसा बन सकते हैं?"
 description: "इंटेलिजेंस के युग में सबसे अहम बात शायद यह नहीं होगी कि आपके पास कितना पैसा है, बल्कि यह कि आप कितनी इंटेलिजेंस का उपयोग कर सकते हैं।"
 kicker: "एक विचार प्रयोग"
+image: "https://images.unsplash.com/photo-1580519542036-c47de6196ba5?w=1200&h=630&fit=crop&q=75&auto=format"
 lang: hi
 lang_order: 3
 ref: ai-tokens

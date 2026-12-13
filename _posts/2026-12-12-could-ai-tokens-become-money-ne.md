@@ -3,6 +3,7 @@ layout: post
 title: "के एआई टोकन भविष्यको पैसा बन्न सक्छ?"
 description: "इन्टेलिजेन्सको युगमा सबैभन्दा महत्त्वपूर्ण कुरा तपाईंसँग कति पैसा छ भन्ने मात्र नभई, तपाईं कति इन्टेलिजेन्स परिचालन गर्न सक्नुहुन्छ भन्ने हुन सक्छ।"
 kicker: "एउटा कल्पना"
+image: "https://images.unsplash.com/photo-1580519542036-c47de6196ba5?w=1200&h=630&fit=crop&q=75&auto=format"
 lang: ne
 lang_order: 2
 ref: ai-tokens

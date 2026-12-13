@@ -3,6 +3,7 @@ layout: post
 title: "AI 代币会成为智能时代的货币吗？"
 description: "在智能时代，最重要的可能越来越不只是你拥有多少钱，而是你能调动多少智能。"
 kicker: "一个思想实验"
+image: "https://images.unsplash.com/photo-1580519542036-c47de6196ba5?w=1200&h=630&fit=crop&q=75&auto=format"
 lang: zh
 lang_order: 4
 ref: ai-tokens
