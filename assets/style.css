@@ -81,11 +81,11 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 20px}
 .prose .note{font-size:13px!important;color:var(--muted);font-style:italic;margin-top:8px}
 .share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:36px 0 0}
 .share span{font-size:14px;color:var(--muted);margin-right:4px}
-.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}
+.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-family:inherit;font-weight:600;font-size:14px;line-height:1;cursor:pointer}
 .share a:hover,.share button:hover{border-color:var(--sky)}
 .sub{margin:40px 0 0;padding:28px;border-radius:16px;background:#0a2540;color:#fff}
 .sub h2{margin:0 0 6px;font-size:24px}.sub p{margin:0 0 16px;color:#cfe6f7;font-size:15px!important}
 .sub form{display:flex;gap:10px;flex-wrap:wrap}
-.sub input{flex:1 1 220px;min-height:46px;padding:0 14px;border-radius:10px;border:1px solid #2c5a86;background:#fff;color:#10223a;font:16px inherit;font-family:inherit}
+.sub input{flex:1 1 220px;min-height:46px;padding:0 14px;border-radius:10px;border:1px solid #2c5a86;background:#fff;color:#10223a;font-family:inherit;font-size:16px}
 .sub button{min-height:46px;padding:0 20px;border:0;border-radius:10px;background:var(--pink);color:#fff;font-weight:700;font-size:16px;font-family:inherit;cursor:pointer}
 .comments{margin-top:44px}.comments h2{font-size:24px}
