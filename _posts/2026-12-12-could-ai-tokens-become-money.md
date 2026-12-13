@@ -3,6 +3,7 @@ layout: post
 title: "Could AI Tokens Become the Money of the Intelligence Age?"
 description: "In the intelligence age, what matters most may increasingly be not simply how much money you own, but how much intelligence you can command."
 tags: [AI, economics, energy]
+kicker: "A thought experiment"
 lang: en
 lang_order: 1
 ref: ai-tokens

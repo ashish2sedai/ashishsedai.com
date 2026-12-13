@@ -2,6 +2,7 @@
 layout: post
 title: "¿Podrían los tokens de IA convertirse en el dinero de la era de la inteligencia?"
 description: "En la era de la inteligencia, lo que más importe quizá no sea solo cuánto dinero tienes, sino cuánta inteligencia puedes movilizar."
+kicker: "Un experimento mental"
 lang: es
 lang_order: 5
 ref: ai-tokens
