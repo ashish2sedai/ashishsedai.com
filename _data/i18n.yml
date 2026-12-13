@@ -1,5 +1,5 @@
-en: {name: "English", written: "Written by", more: "More articles", hello: "Say hello"}
-ne: {name: "नेपाली", written: "लेखक:", more: "थप लेखहरू", hello: "सम्पर्क गर्नुहोस्"}
-hi: {name: "हिन्दी", written: "लेखक:", more: "और लेख", hello: "संपर्क करें"}
-zh: {name: "中文", written: "作者：", more: "更多文章", hello: "联系我"}
-es: {name: "Español", written: "Escrito por", more: "más artículos", hello: "Escríbeme"}
+en: {name: "English", written: "Written by", more: "More articles", hello: "Say hello", note: "This is a personal blog. The views expressed here are my own and do not represent any employer or organization."}
+ne: {name: "नेपाली", written: "लेखक:", more: "थप लेखहरू", hello: "सम्पर्क गर्नुहोस्", note: "यो व्यक्तिगत ब्लग हो। यहाँ व्यक्त विचारहरू मेरा निजी हुन्, र कुनै पनि रोजगारदाता वा संस्थाको प्रतिनिधित्व गर्दैनन्।"}
+hi: {name: "हिन्दी", written: "लेखक:", more: "और लेख", hello: "संपर्क करें", note: "यह एक निजी ब्लॉग है। यहाँ व्यक्त विचार मेरे अपने हैं और किसी भी नियोक्ता या संस्था का प्रतिनिधित्व नहीं करते।"}
+zh: {name: "中文", written: "作者：", more: "更多文章", hello: "联系我", note: "这是一个个人博客。文中观点仅代表我个人，不代表任何雇主或机构。"}
+es: {name: "Español", written: "Escrito por", more: "más artículos", hello: "Escríbeme", note: "Este es un blog personal. Las opiniones expresadas aquí son mías y no representan a ningún empleador ni organización."}

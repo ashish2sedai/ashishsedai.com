@@ -78,3 +78,4 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 20px}
 .prose figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:0;background:var(--card)}
 .prose figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .prose figcaption a{color:inherit}
+.prose .note{font-size:13px!important;color:var(--muted);font-style:italic;margin-top:8px}
