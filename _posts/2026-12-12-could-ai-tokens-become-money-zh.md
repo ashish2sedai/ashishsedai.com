@@ -11,7 +11,7 @@ permalink: /posts/could-ai-tokens-become-money/zh/
 ---
 人类社会一再改变表示和交换价值的方式。商业经历了以物易物、贵金属与硬币、纸币、银行存款、信用卡，直到如今大多看不见的数字支付。货币本身之所以经久不衰，是因为它履行三项基本职能：交换媒介、价值储藏，以及衡量价格的共同单位。人工智能引出了一个耐人寻味的问题：接下来会是什么？如果 AI 最终像电力或互联网一样成为日常生活的基础，嵌入我们的家庭、企业、车辆、工厂和机器人之中，那么获取 AI 智能的能力本身，是否会成为一种经济财富？未来某种形式的 AI 代币，是否会从一种技术性的计算单位，演变成类似货币的东西？
 
-<figure><img src="https://images.unsplash.com/photo-1768429670472-c37090eb7e37?w=1400&h=790&fit=crop&q=75&auto=format" alt="A pile of ancient gold coins with pottery shards" loading="lazy"><figcaption>Photo: <a href="https://unsplash.com/photos/a-pile-of-ancient-gold-coins-with-pottery-shards-yMzkd0ilkdM">@adialbulescu</a> on Unsplash</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?w=1400&h=790&fit=crop&q=75&auto=format" alt="Banknotes from many countries scattered on a table" loading="lazy"><figcaption>Photo: <a href="https://unsplash.com/photos/international-banknotes-scattered-on-surface-SAYzxuS1O3M">@ninjason</a> on Unsplash</figcaption></figure>
 
 今天，AI 代币（token）离成为货币或代表交换价值还差得很远。它只是 AI 模型用来处理和生成信息的一种单位；商业 AI 服务商已经按输入和输出的 token 数量为部分服务计费。但想象一下，如果我们对 AI 的依赖大幅加深，会发生什么。未来的一个家庭可能拥有多个 AI 智能体和实体机器人，负责做饭、打扫、辅导孩子、打理财务、安排出行、监测能耗、维护房屋，并与成千上万台其他机器通信。一家企业也许只使用相对较少的传统软件系统，却每天运行数以百万计的自主 AI 任务：设计产品、分析市场、谈判采购、优化工厂、管理物流。在这样的世界里，一个人或一个组织能够调动多少智能，可能几乎与其拥有多少金融资本同样重要。
 
