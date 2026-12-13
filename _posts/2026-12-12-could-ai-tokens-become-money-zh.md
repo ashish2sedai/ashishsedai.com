@@ -21,7 +21,7 @@ permalink: /posts/could-ai-tokens-become-money/zh/
 
 当机器开始与机器进行交易时，这一转变就更加有趣了。你的家用 AI 可以与电网协商用电；你的汽车可以自动购买充电服务；一个金融智能体可以向另一个模型购买专业分析；一个设计 AI 可以购买工程仿真；家用机器人也可以从另一项 AI 服务临时获取某种能力。人们不必逐一批准每一笔小额购买，智能体可以在主人设定的范围内做出数以百万计的微观决策。这已不完全是科幻：国际清算银行（BIS）的研究已经考察了生成式 AI 智能体在支付系统中执行复杂流动性管理任务的情况，各国央行也在积极探索可编程、代币化的货币形式。需要强调的是，这些金融代币与 AI 模型的 token 并不是一回事，但两种趋势指向同一个更宏观的方向：经济活动正变得越来越可编程，也越来越能够由机器来执行。
 
-<figure><img src="https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?w=1400&h=790&fit=crop&q=75&auto=format" alt="A smart thermostat managing a home's energy use" loading="lazy"><figcaption>Photo: <a href="https://unsplash.com/photos/gray-nest-thermostat-displaying-at-63-RFAHj4tI37Y">@danlefeb</a> on Unsplash</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1792527424005-401d3b4edb6e?w=1400&h=790&fit=crop&q=75&auto=format" alt="Two food delivery robots waiting on a city street" loading="lazy"><figcaption>Photo: <a href="https://unsplash.com/photos/two-food-delivery-robots-on-street-Cj87RNd9oso">@rm_reins</a> on Unsplash</figcaption></figure>
 
 正是在这里，传统货币可能变得不那么显眼，却并不会因此失去意义。一个人仍可能拥有以美元计价的资产，收入也仍以美元结算，但他的 AI 可以自动把这些金融财富转换为电力、算力、数据访问、机器人服务和智能。人们将越来越多地管理一份*智能预算*，而不是逐笔批准金融交易。想象你对自己的 AI 说："把我年度智能配额的 5% 用来提升孩子的教育，10% 用来寻找投资机会，15% 用来经营我的生意。"在这些指令之下，可能有数以百万计的经济交换在自动进行。美元或许仍是最终的结算层，而 AI 代币或智能积分则成为机器的运营货币。电力是一个很好的类比：消费者用美元支付电费，但电力系统本身是以兆瓦、兆瓦时、备用容量、爬坡速率和输电能力来运行的。AI 经济同样可以用货币结算，而实际上以 token、算力、带宽和能源来运转。
 
