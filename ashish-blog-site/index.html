@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<section class="hero">
+  {% include hero-art.svg %}
+  <div class="wrap herotext">
+    <h1>{{ site.tagline }}</h1>
+    <p>Essays on power grids, forecasting, and what artificial intelligence will change.</p>
+    <p class="cta"><a class="btn" href="{{ '/posts/' | relative_url }}">Read the essays</a> <a class="btn ghost" href="{{ '/contact/' | relative_url }}">Contact</a></p>
+  </div>
+</section>
+<section class="wrap latest">
+  <h2>Latest writing</h2>
+  <div class="cards">
+  {% for post in site.posts limit:6 %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+</section>

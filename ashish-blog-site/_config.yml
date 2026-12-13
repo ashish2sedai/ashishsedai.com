@@ -1,0 +1,16 @@
+# ---- Edit these to make the blog yours ----
+title: Ashish Sedai
+tagline: Notes on energy, AI and the systems that run our world
+description: Essays on power grids, energy, artificial intelligence and where they meet.
+author: Ashish Sedai
+email: ashis2sedai@gmail.com
+github: ""           # GitHub username — leave blank to hide
+linkedin: ""         # LinkedIn profile URL slug, e.g. ashish-sedai — leave blank to hide
+url: "https://ashishsedai.com"
+baseurl: ""
+
+# ---- Build settings (no need to change) ----
+markdown: kramdown
+permalink: /posts/:title/
+timezone: America/New_York
+exclude: [README.md, preview.py]
