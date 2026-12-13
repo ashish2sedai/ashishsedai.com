@@ -1,5 +1,5 @@
-en: {name: "English", written: "Written by", more: "More essays", hello: "Say hello"}
+en: {name: "English", written: "Written by", more: "More articles", hello: "Say hello"}
 ne: {name: "नेपाली", written: "लेखक:", more: "थप लेखहरू", hello: "सम्पर्क गर्नुहोस्"}
 hi: {name: "हिन्दी", written: "लेखक:", more: "और लेख", hello: "संपर्क करें"}
 zh: {name: "中文", written: "作者：", more: "更多文章", hello: "联系我"}
-es: {name: "Español", written: "Escrito por", more: "Más ensayos", hello: "Escríbeme"}
+es: {name: "Español", written: "Escrito por", more: "más artículos", hello: "Escríbeme"}

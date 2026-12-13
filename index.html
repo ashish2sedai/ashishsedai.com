@@ -1,17 +1,16 @@
 ---
 layout: default
 ---
-<section class="hero">
-  {% include hero-art.svg %}
-  <div class="wrap herotext">
-    <h1>{{ site.tagline }}</h1>
-    <p>Essays on power grids, forecasting, and what artificial intelligence will change.</p>
-    <p class="cta"><a class="btn" href="{{ '/posts/' | relative_url }}">Read the essays</a> <a class="btn ghost" href="{{ '/contact/' | relative_url }}">Contact</a></p>
-  </div>
-</section>
-<section class="wrap latest">
-  <h2>Latest writing</h2>
-  <div class="cards">
-  {% assign main_posts = site.posts | where_exp: "p", "p.translation != true" %}{% for post in main_posts limit:6 %}{% include post-card.html post=post %}{% endfor %}
-  </div>
+<section class="wrap home">
+  <h1>Articles</h1>
+  {% assign main_posts = site.posts | where_exp: "p", "p.translation != true" %}
+  <ul class="list">
+  {% for post in main_posts %}
+    <li><a href="{{ post.url | relative_url }}">
+      <span class="d">{{ post.date | date: "%B %-d, %Y" }}</span>
+      <span class="t">{{ post.title }}</span>
+      {% if post.description %}<span class="s">{{ post.description }}</span>{% endif %}
+    </a></li>
+  {% endfor %}
+  </ul>
 </section>

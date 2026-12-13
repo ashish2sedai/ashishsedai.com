@@ -3,5 +3,5 @@
   <span class="meta">{{ include.post.date | date: "%B %-d, %Y" }} · {{ words | divided_by: 220 | plus: 1 }} min read</span>
   <h3>{{ include.post.title }}</h3>
   <p>{{ include.post.description | default: include.post.excerpt | strip_html | truncatewords: 40 }}</p>
-  <span class="more">Read the essay →</span>
+  <span class="more">Read the article →</span>
 </a>

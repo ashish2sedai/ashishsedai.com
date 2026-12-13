@@ -65,3 +65,11 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 20px}
 .langs span{background:var(--sky);border-color:var(--sky);color:var(--sea)}
 .langs a:hover{border-color:var(--sky);color:#fff}
 .pagehead .kicker{display:inline-block;margin:0 0 14px;padding:4px 12px;border-radius:999px;background:var(--pink);color:#fff;font-size:14px;font-weight:700}
+.home{padding-block:56px 80px;max-width:820px}
+.home h1{font-weight:300;font-size:clamp(32px,4.6vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 28px}
+.list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.list a{display:grid;gap:6px;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.list .d{font-size:14px;color:var(--muted)}
+.list .t{font-size:clamp(22px,2.6vw,28px);font-weight:700;line-height:1.2}
+.list .s{color:var(--muted);font-size:17px}
+.list a:hover .t{color:var(--link)}
