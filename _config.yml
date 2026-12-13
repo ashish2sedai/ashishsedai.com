@@ -8,7 +8,7 @@ github: ""           # GitHub username — leave blank to hide
 linkedin: ""         # LinkedIn profile URL slug, e.g. ashish-sedai — leave blank to hide
 url: "https://ashishsedai.com"
 substack: ""      # your Substack name, e.g. ashishsedai (shows the email signup box)
-goatcounter: ""      # your GoatCounter code, e.g. ashishsedai (turns on visitor stats)
+goatcounter: "ashishsedai"   # your GoatCounter code, e.g. ashishsedai (turns on visitor stats)
 cusdis_app_id: ""   # from cusdis.com (shows the comments section)
 baseurl: ""
 
