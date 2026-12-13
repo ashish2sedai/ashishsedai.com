@@ -15,7 +15,7 @@ layout: default
 {{ content }}
 {% include share.html t=t %}
 <hr>
-<p class="sign">{{ t.written }} {{ site.author }}. <a href="{{ '/posts/' | relative_url }}">{{ t.more }}</a> · <a href="{{ '/contact/' | relative_url }}">{{ t.hello }}</a></p>
+<p class="sign">{{ t.written }} {{ site.author }}{{ t.assist }}. <a href="{{ '/posts/' | relative_url }}">{{ t.more }}</a> · <a href="{{ '/contact/' | relative_url }}">{{ t.hello }}</a></p>
 <p class="note">{{ t.note }}</p>
 {% include subscribe.html t=t %}
 {% include comments.html t=t %}
