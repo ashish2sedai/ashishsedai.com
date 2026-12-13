@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 150 1200 320" role="img" aria-label="The evolution of money: barter, coins, paper money, banks, cards, digital payments, and perhaps AI tokens next">
+<rect y="150" width="1200" height="320" fill="#0a2540"/>
+<g fill="#fff" opacity=".5"><circle cx="80" cy="170" r="1.5"/><circle cx="300" cy="180" r="1"/><circle cx="520" cy="70" r="1.3"/><circle cx="760" cy="45" r="1"/><circle cx="980" cy="80" r="1.5"/><circle cx="1130" cy="40" r="1"/></g>
+<path d="M90 300 H1050" stroke="#1d4a78" stroke-width="6" stroke-linecap="round"/>
+<path d="M940 300 H1050" stroke="#ff5c8a" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round"/>
+<g stroke="#8fd3ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <!-- barter: two goods with swap arrows -->
+ <circle cx="120" cy="300" r="62" fill="#163e66" stroke="#2c5a86"/>
+ <path d="M88 282 h26 m-8 -8 l8 8 -8 8 M152 318 h-26 m8 -8 l-8 8 8 8"/>
+ <circle cx="80" cy="282" r="9"/><rect x="152" y="309" width="18" height="18" rx="3"/>
+ <!-- coin -->
+ <circle cx="270" cy="300" r="62" fill="#163e66" stroke="#2c5a86"/>
+ <circle cx="270" cy="300" r="30"/><circle cx="270" cy="300" r="20" stroke-dasharray="3 6"/>
+ <!-- paper note -->
+ <circle cx="420" cy="300" r="62" fill="#163e66" stroke="#2c5a86"/>
+ <rect x="385" y="278" width="70" height="44" rx="4"/><circle cx="420" cy="300" r="11"/>
+ <!-- bank -->
+ <circle cx="570" cy="300" r="62" fill="#163e66" stroke="#2c5a86"/>
+ <path d="M538 282 L570 264 L602 282 Z M542 322 H598 M548 288 v28 M563 288 v28 M577 288 v28 M592 288 v28"/>
+ <!-- card -->
+ <circle cx="720" cy="300" r="62" fill="#163e66" stroke="#2c5a86"/>
+ <rect x="686" y="280" width="68" height="44" rx="6"/><path d="M686 292 H754 M696 312 h18"/>
+ <!-- phone -->
+ <circle cx="870" cy="300" r="62" fill="#163e66" stroke="#2c5a86"/>
+ <rect x="852" y="266" width="36" height="66" rx="7"/><path d="M864 322 h12 M900 284 q10 16 0 32 M910 276 q18 24 0 48"/>
+</g>
+<!-- AI token -->
+<g>
+ <circle cx="1060" cy="300" r="96" fill="#ff5c8a" opacity=".12"/>
+ <circle cx="1060" cy="300" r="70" fill="#ff5c8a" opacity=".2"/>
+ <path d="M1060 244 L1108 272 V328 L1060 356 L1012 328 V272 Z" fill="#ff5c8a"/>
+ <g stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="1060" cy="300" r="12"/><path d="M1060 272 v16 M1060 312 v16 M1034 286 l14 8 M1072 306 l14 8 M1086 286 l-14 8 M1048 306 l-14 8"/></g>
+ <text x="1060" y="420" fill="#ff5c8a" font-family="Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle">?</text>
+</g>
+</svg>
